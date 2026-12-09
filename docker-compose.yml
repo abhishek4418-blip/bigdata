@@ -1,0 +1,70 @@
+name: taxi-observatory
+x-hadoop: &hadoop
+  image: taxi-hadoop-spark:local
+  build:
+    context: .
+    dockerfile: docker/Dockerfile.hadoop
+  networks: [taxi]
+  restart: unless-stopped
+services:
+  namenode:
+    <<: *hadoop
+    hostname: namenode
+    command: [namenode]
+    volumes: [namenode:/hadoop/name]
+    healthcheck:
+      test: [CMD-SHELL, "hdfs dfsadmin -safemode get | grep -q 'OFF'"]
+      interval: 10s
+      timeout: 10s
+      retries: 30
+  datanode:
+    <<: *hadoop
+    hostname: datanode
+    command: [datanode]
+    volumes: [datanode:/hadoop/data]
+    depends_on: [namenode]
+  hdfs-web:
+    image: nginx:1.28-alpine
+    volumes: ["./docker/conf/hdfs-web.conf:/etc/nginx/conf.d/default.conf:ro"]
+    ports: ["127.0.0.1:9870:80"]
+    networks: [taxi]
+    restart: unless-stopped
+    depends_on: [namenode,datanode]
+  resourcemanager:
+    <<: *hadoop
+    hostname: resourcemanager
+    command: [resourcemanager]
+    ports: ["127.0.0.1:8088:8088"]
+    depends_on: [namenode]
+    healthcheck:
+      test: [CMD-SHELL, "curl -fsS http://resourcemanager:8088/ws/v1/cluster/info >/dev/null"]
+      interval: 10s
+      timeout: 10s
+      retries: 30
+  nodemanager:
+    <<: *hadoop
+    hostname: nodemanager
+    command: [nodemanager]
+    volumes: [".:/workspace"]
+    ports: ["127.0.0.1:8042:8042"]
+    depends_on: [resourcemanager,datanode]
+  client:
+    <<: *hadoop
+    hostname: client
+    command: [sleep,infinity]
+    restart: "no"
+    volumes: [".:/workspace"]
+    depends_on: [namenode,resourcemanager,nodemanager]
+  api:
+    image: python:3.11-slim
+    profiles: [web]
+    working_dir: /app
+    volumes: [".:/app"]
+    command: [sh, -c, "pip install --no-cache-dir -r requirements.txt && python -m uvicorn backend.main:app --host 0.0.0.0 --port 8000"]
+    ports: ["127.0.0.1:8000:8000"]
+    networks: [taxi]
+networks:
+  taxi:
+volumes:
+  namenode:
+  datanode:

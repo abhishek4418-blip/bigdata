@@ -1,0 +1,34 @@
+{
+  "dataset": "NYC TLC Yellow Taxi · January 2024",
+  "engine": "spark-yarn",
+  "period_start": "2024-01-01",
+  "period_end": "2024-01-31",
+  "raw_rows": 2964624,
+  "accepted_rows": 2871850,
+  "rejected_rows": 92774,
+  "quality": {
+    "outside_period": 18,
+    "invalid_duration": 886,
+    "invalid_total": 32230,
+    "accepted": 2871850,
+    "invalid_distance": 59640
+  },
+  "sources": [
+    {
+      "file": "yellow_tripdata_2024-01.parquet",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-01.parquet",
+      "bytes": 49961641,
+      "sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510"
+    },
+    {
+      "file": "taxi_zone_lookup.csv",
+      "url": "https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv",
+      "bytes": 12331,
+      "sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed"
+    }
+  ],
+  "built_at": "2026-11-27T19:16:07.177575+00:00",
+  "build_seconds": 3.689,
+  "rules_version": "v1",
+  "note": "Pickup timestamps are NYC local wall time; monetary totals are recorded gross USD, not profit."
+}

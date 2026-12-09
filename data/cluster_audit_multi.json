@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "application_id": "application_1795806830644_0002",
+  "months": 33,
+  "raw_rows": 123471721,
+  "clean_rows": 117619446,
+  "gross_usd": 3391587309.53,
+  "quality": {
+    "invalid_total": 1627184,
+    "accepted": 117619446,
+    "outside_period": 802,
+    "invalid_distance": 3243728,
+    "invalid_duration": 980561
+  },
+  "evidence_log": "data/cluster-run-multi-20261128-022826.log",
+  "checked_at": "2026-11-27T19:52:38.162350+00:00"
+}

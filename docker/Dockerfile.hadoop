@@ -1,0 +1,23 @@
+FROM eclipse-temurin:11-jdk-jammy
+ARG HADOOP_VERSION=3.3.6
+ARG SPARK_VERSION=3.5.3
+ARG HADOOP_URL=https://mirror.facebook.net/apache/hadoop/core/hadoop-3.3.6/hadoop-3.3.6.tar.gz
+ARG SPARK_URL=https://repo.huaweicloud.com/apache/spark/spark-3.5.3/spark-3.5.3-bin-hadoop3.tgz
+RUN apt-get update && apt-get install -y --no-install-recommends curl python3 python3-pip procps tini ca-certificates && rm -rf /var/lib/apt/lists/*
+RUN curl -fSL --retry 3 "${HADOOP_URL}" -o /tmp/hadoop.tgz \
+ && echo 'de3eaca2e0517e4b569a88b63c89fae19cb8ac6c01ff990f1ff8f0cc0f3128c8e8a23db01577ca562a0e0bb1b4a3889f8c74384e609cd55e537aada3dcaa9f8a  /tmp/hadoop.tgz' | sha512sum -c - \
+ && tar -xzf /tmp/hadoop.tgz -C /opt && mv /opt/hadoop-${HADOOP_VERSION} /opt/hadoop && rm /tmp/hadoop.tgz
+RUN curl -fSL --retry 3 "${SPARK_URL}" -o /tmp/spark.tgz \
+ && echo '3b041e538282c15ad3b0ab2f05d558e1be2d16e047c2a98ca9c08176c4a50e7101bd2199aec97a66fdabf4b3f490c2c1cefd547bbe35a1b3e3143e066948ee6d  /tmp/spark.tgz' | sha512sum -c - \
+ && tar -xzf /tmp/spark.tgz -C /opt && mv /opt/spark-${SPARK_VERSION}-bin-hadoop3 /opt/spark && rm /tmp/spark.tgz
+ENV HADOOP_HOME=/opt/hadoop SPARK_HOME=/opt/spark HADOOP_CONF_DIR=/opt/hadoop/etc/hadoop
+ENV PATH=/opt/hadoop/bin:/opt/hadoop/sbin:/opt/spark/bin:$PATH
+ENV HDFS_NAMENODE_USER=root HDFS_DATANODE_USER=root YARN_RESOURCEMANAGER_USER=root YARN_NODEMANAGER_USER=root
+ENV PYSPARK_PYTHON=python3 PYTHONUTF8=1
+COPY requirements.txt /tmp/requirements.txt
+RUN pip3 install --no-cache-dir -r /tmp/requirements.txt
+COPY docker/conf/ /opt/hadoop/etc/hadoop/
+COPY docker/entrypoint.sh /entrypoint.sh
+RUN sed -i 's/\r$//' /entrypoint.sh && chmod +x /entrypoint.sh && mkdir -p /hadoop/name /hadoop/data /hadoop/tmp /hadoop/logs
+WORKDIR /workspace
+ENTRYPOINT ["/usr/bin/tini","--","/entrypoint.sh"]

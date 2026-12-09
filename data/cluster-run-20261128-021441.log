@@ -1,0 +1,88 @@
+26/11/27 19:14:43 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/27 19:14:43 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at resourcemanager/172.18.0.4:8032
+26/11/27 19:14:44 INFO Configuration: resource-types.xml not found
+26/11/27 19:14:44 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/11/27 19:14:44 INFO Client: Verifying our application has not requested more than the maximum memory capability of the cluster (4096 MB per container)
+26/11/27 19:14:44 INFO Client: Will allocate AM container, with 1408 MB memory including 384 MB overhead
+26/11/27 19:14:44 INFO Client: Setting up container launch context for our AM
+26/11/27 19:14:44 INFO Client: Setting up the launch environment for our AM container
+26/11/27 19:14:44 INFO Client: Preparing resources for our AM container
+26/11/27 19:14:44 WARN Client: Neither spark.yarn.jars nor spark.yarn.archive is set, falling back to uploading libraries under SPARK_HOME.
+26/11/27 19:14:48 INFO Client: Uploading resource file:/tmp/spark-ee7ae711-ca34-4210-8479-f7348f34bf3c/__spark_libs__180926190109239980.zip -> hdfs://namenode:9000/user/root/.sparkStaging/application_1795806830644_0001/__spark_libs__180926190109239980.zip
+26/11/27 19:14:49 INFO Client: Uploading resource file:/workspace/pipeline/spark_etl.py -> hdfs://namenode:9000/user/root/.sparkStaging/application_1795806830644_0001/spark_etl.py
+26/11/27 19:14:49 INFO Client: Uploading resource file:/opt/spark/python/lib/pyspark.zip -> hdfs://namenode:9000/user/root/.sparkStaging/application_1795806830644_0001/pyspark.zip
+26/11/27 19:14:49 INFO Client: Uploading resource file:/opt/spark/python/lib/py4j-0.10.9.7-src.zip -> hdfs://namenode:9000/user/root/.sparkStaging/application_1795806830644_0001/py4j-0.10.9.7-src.zip
+26/11/27 19:14:49 INFO Client: Uploading resource file:/tmp/spark-ee7ae711-ca34-4210-8479-f7348f34bf3c/__spark_conf__10690510628046405801.zip -> hdfs://namenode:9000/user/root/.sparkStaging/application_1795806830644_0001/__spark_conf__.zip
+26/11/27 19:14:50 INFO SecurityManager: Changing view acls to: root
+26/11/27 19:14:50 INFO SecurityManager: Changing modify acls to: root
+26/11/27 19:14:50 INFO SecurityManager: Changing view acls groups to: 
+26/11/27 19:14:50 INFO SecurityManager: Changing modify acls groups to: 
+26/11/27 19:14:50 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/11/27 19:14:50 INFO Client: Submitting application application_1795806830644_0001 to ResourceManager
+26/11/27 19:14:50 INFO YarnClientImpl: Submitted application application_1795806830644_0001
+26/11/27 19:14:51 INFO Client: Application report for application_1795806830644_0001 (state: ACCEPTED)
+26/11/27 19:14:51 INFO Client: 
+	 client token: N/A
+	 diagnostics: AM container is launched, waiting for AM container to Register with RM
+	 ApplicationMaster host: N/A
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1795806890223
+	 final status: UNDEFINED
+	 tracking URL: http://resourcemanager:8088/proxy/application_1795806830644_0001/
+	 user: root
+26/11/27 19:14:57 INFO Client: Application report for application_1795806830644_0001 (state: RUNNING)
+26/11/27 19:14:57 INFO Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: nodemanager
+	 ApplicationMaster RPC port: 42989
+	 queue: default
+	 start time: 1795806890223
+	 final status: UNDEFINED
+	 tracking URL: http://resourcemanager:8088/proxy/application_1795806830644_0001/
+	 user: root
+26/11/27 19:15:27 INFO Client: Application report for application_1795806830644_0001 (state: RUNNING)
+26/11/27 19:15:42 INFO Client: Application report for application_1795806830644_0001 (state: FINISHED)
+26/11/27 19:15:42 INFO Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: nodemanager
+	 ApplicationMaster RPC port: 42989
+	 queue: default
+	 start time: 1795806890223
+	 final status: SUCCEEDED
+	 tracking URL: http://resourcemanager:8088/proxy/application_1795806830644_0001/
+	 user: root
+26/11/27 19:15:42 INFO ShutdownHookManager: Shutdown hook called
+26/11/27 19:15:42 INFO ShutdownHookManager: Deleting directory /tmp/spark-ee7ae711-ca34-4210-8479-f7348f34bf3c
+26/11/27 19:15:42 INFO ShutdownHookManager: Deleting directory /tmp/spark-320b42d7-c333-4165-9510-ba8ee71c73c7
+2026-11-27 19:15:44,128 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at resourcemanager/172.18.0.4:8032
+2026-11-27 19:15:44,526 INFO conf.Configuration: resource-types.xml not found
+2026-11-27 19:15:44,527 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+Application Report : 
+	Application-Id : application_1795806830644_0001
+	Application-Name : spark_etl.py
+	Application-Type : SPARK
+	User : root
+	Queue : default
+	Application Priority : 0
+	Start-Time : 1795806890223
+	Finish-Time : 1795806942454
+	Progress : 100%
+	State : FINISHED
+	Final-State : SUCCEEDED
+	Tracking-URL : N/A
+	RPC Port : 42989
+	AM Host : nodemanager
+	Aggregate Resource Allocation : 147775 MB-seconds, 95 vcore-seconds
+	Aggregate Resource Preempted : 0 MB-seconds, 0 vcore-seconds
+	Log Aggregation Status : NOT_START
+	Diagnostics : 
+	Unmanaged Application : false
+	Application Node Label Expression : <Not set>
+	AM container Node Label Expression : <DEFAULT_PARTITION>
+	TimeoutType : LIFETIME	ExpiryTime : UNLIMITED	RemainingTime : -1seconds
+
+          32           32           64558764 /taxi/silver/2024-01/clean
+           1            2                847 /taxi/silver/2024-01/quality

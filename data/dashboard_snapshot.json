@@ -1,0 +1,1207 @@
+{
+  "summary": {
+    "trips": 2871850,
+    "gross_usd": 78477579.4699998,
+    "avg_total_usd": 27.326489708724274,
+    "avg_distance_mi": 3.293737158974172,
+    "avg_duration_min": 15.742712902832686
+  },
+  "daily": [
+    {
+      "date": "2024-01-01",
+      "trips": 75638,
+      "gross_usd": 2339064.9400000004
+    },
+    {
+      "date": "2024-01-02",
+      "trips": 73016,
+      "gross_usd": 2254368.1199999927
+    },
+    {
+      "date": "2024-01-03",
+      "trips": 79966,
+      "gross_usd": 2338580.809999994
+    },
+    {
+      "date": "2024-01-04",
+      "trips": 100176,
+      "gross_usd": 2781126.919999999
+    },
+    {
+      "date": "2024-01-05",
+      "trips": 100170,
+      "gross_usd": 2701895.4099999936
+    },
+    {
+      "date": "2024-01-06",
+      "trips": 93847,
+      "gross_usd": 2404076.369999992
+    },
+    {
+      "date": "2024-01-07",
+      "trips": 65248,
+      "gross_usd": 1872581.4599999965
+    },
+    {
+      "date": "2024-01-08",
+      "trips": 77754,
+      "gross_usd": 2200618.0099999993
+    },
+    {
+      "date": "2024-01-09",
+      "trips": 90485,
+      "gross_usd": 2324349.089999998
+    },
+    {
+      "date": "2024-01-10",
+      "trips": 92540,
+      "gross_usd": 2528628.4499999965
+    },
+    {
+      "date": "2024-01-11",
+      "trips": 102124,
+      "gross_usd": 2878869.459999997
+    },
+    {
+      "date": "2024-01-12",
+      "trips": 100566,
+      "gross_usd": 2828986.469999999
+    },
+    {
+      "date": "2024-01-13",
+      "trips": 101658,
+      "gross_usd": 2622622.3200000008
+    },
+    {
+      "date": "2024-01-14",
+      "trips": 91153,
+      "gross_usd": 2418367.999999994
+    },
+    {
+      "date": "2024-01-15",
+      "trips": 74840,
+      "gross_usd": 2142830.1199999945
+    },
+    {
+      "date": "2024-01-16",
+      "trips": 90302,
+      "gross_usd": 2602212.1899999953
+    },
+    {
+      "date": "2024-01-17",
+      "trips": 106600,
+      "gross_usd": 2930147.2599999974
+    },
+    {
+      "date": "2024-01-18",
+      "trips": 107082,
+      "gross_usd": 2909006.7199999965
+    },
+    {
+      "date": "2024-01-19",
+      "trips": 93120,
+      "gross_usd": 2455294.2399999914
+    },
+    {
+      "date": "2024-01-20",
+      "trips": 104760,
+      "gross_usd": 2549469.2799999984
+    },
+    {
+      "date": "2024-01-21",
+      "trips": 81340,
+      "gross_usd": 2226303.589999999
+    },
+    {
+      "date": "2024-01-22",
+      "trips": 83115,
+      "gross_usd": 2341168.1999999904
+    },
+    {
+      "date": "2024-01-23",
+      "trips": 97104,
+      "gross_usd": 2613501.589999997
+    },
+    {
+      "date": "2024-01-24",
+      "trips": 102511,
+      "gross_usd": 2767299.2999999938
+    },
+    {
+      "date": "2024-01-25",
+      "trips": 107111,
+      "gross_usd": 2972488.5399999917
+    },
+    {
+      "date": "2024-01-26",
+      "trips": 102777,
+      "gross_usd": 2790709.2799999937
+    },
+    {
+      "date": "2024-01-27",
+      "trips": 107318,
+      "gross_usd": 2689310.069999997
+    },
+    {
+      "date": "2024-01-28",
+      "trips": 89342,
+      "gross_usd": 2388094.649999999
+    },
+    {
+      "date": "2024-01-29",
+      "trips": 82151,
+      "gross_usd": 2317830.379999998
+    },
+    {
+      "date": "2024-01-30",
+      "trips": 98576,
+      "gross_usd": 2620864.599999992
+    },
+    {
+      "date": "2024-01-31",
+      "trips": 99460,
+      "gross_usd": 2666913.6299999957
+    }
+  ],
+  "hourly": [
+    {
+      "hour": 0,
+      "trips": 75332
+    },
+    {
+      "hour": 1,
+      "trips": 50588
+    },
+    {
+      "hour": 2,
+      "trips": 35025
+    },
+    {
+      "hour": 3,
+      "trips": 22971
+    },
+    {
+      "hour": 4,
+      "trips": 15313
+    },
+    {
+      "hour": 5,
+      "trips": 17500
+    },
+    {
+      "hour": 6,
+      "trips": 39458
+    },
+    {
+      "hour": 7,
+      "trips": 80928
+    },
+    {
+      "hour": 8,
+      "trips": 113594
+    },
+    {
+      "hour": 9,
+      "trips": 125672
+    },
+    {
+      "hour": 10,
+      "trips": 135440
+    },
+    {
+      "hour": 11,
+      "trips": 146777
+    },
+    {
+      "hour": 12,
+      "trips": 159977
+    },
+    {
+      "hour": 13,
+      "trips": 165402
+    },
+    {
+      "hour": 14,
+      "trips": 178078
+    },
+    {
+      "hour": 15,
+      "trips": 184040
+    },
+    {
+      "hour": 16,
+      "trips": 185008
+    },
+    {
+      "hour": 17,
+      "trips": 200420
+    },
+    {
+      "hour": 18,
+      "trips": 206502
+    },
+    {
+      "hour": 19,
+      "trips": 178947
+    },
+    {
+      "hour": 20,
+      "trips": 155645
+    },
+    {
+      "hour": 21,
+      "trips": 156046
+    },
+    {
+      "hour": 22,
+      "trips": 138427
+    },
+    {
+      "hour": 23,
+      "trips": 104760
+    }
+  ],
+  "zones": [
+    {
+      "pu_id": 161,
+      "zone": "Midtown Center",
+      "borough": "Manhattan",
+      "trips": 140241,
+      "gross_usd": 3357496.780000004
+    },
+    {
+      "pu_id": 237,
+      "zone": "Upper East Side South",
+      "borough": "Manhattan",
+      "trips": 140167,
+      "gross_usd": 2772045.19
+    },
+    {
+      "pu_id": 132,
+      "zone": "JFK Airport",
+      "borough": "Queens",
+      "trips": 138473,
+      "gross_usd": 11196825.65000001
+    },
+    {
+      "pu_id": 236,
+      "zone": "Upper East Side North",
+      "borough": "Manhattan",
+      "trips": 134036,
+      "gross_usd": 2714212.84
+    },
+    {
+      "pu_id": 162,
+      "zone": "Midtown East",
+      "borough": "Manhattan",
+      "trips": 104387,
+      "gross_usd": 2434472.5799999977
+    },
+    {
+      "pu_id": 230,
+      "zone": "Times Sq/Theatre District",
+      "borough": "Manhattan",
+      "trips": 103027,
+      "gross_usd": 2766568.599999993
+    },
+    {
+      "pu_id": 186,
+      "zone": "Penn Station/Madison Sq West",
+      "borough": "Manhattan",
+      "trips": 102179,
+      "gross_usd": 2462598.630000003
+    },
+    {
+      "pu_id": 142,
+      "zone": "Lincoln Square East",
+      "borough": "Manhattan",
+      "trips": 101854,
+      "gross_usd": 2171677.6299999994
+    },
+    {
+      "pu_id": 138,
+      "zone": "LaGuardia Airport",
+      "borough": "Queens",
+      "trips": 87705,
+      "gross_usd": 5820783.580000004
+    },
+    {
+      "pu_id": 239,
+      "zone": "Upper West Side South",
+      "borough": "Manhattan",
+      "trips": 86539,
+      "gross_usd": 1834731.9100000008
+    }
+  ],
+  "payments": [
+    {
+      "payment_type": 1,
+      "trips": 2298348
+    },
+    {
+      "payment_type": 2,
+      "trips": 422829
+    },
+    {
+      "payment_type": 0,
+      "trips": 117255
+    },
+    {
+      "payment_type": 4,
+      "trips": 22805
+    },
+    {
+      "payment_type": 3,
+      "trips": 10613
+    }
+  ],
+  "heatmap": [
+    {
+      "weekday": 1,
+      "hour": 0,
+      "trips": 11333
+    },
+    {
+      "weekday": 1,
+      "hour": 1,
+      "trips": 9038
+    },
+    {
+      "weekday": 1,
+      "hour": 2,
+      "trips": 6892
+    },
+    {
+      "weekday": 1,
+      "hour": 3,
+      "trips": 5347
+    },
+    {
+      "weekday": 1,
+      "hour": 4,
+      "trips": 3912
+    },
+    {
+      "weekday": 1,
+      "hour": 5,
+      "trips": 3513
+    },
+    {
+      "weekday": 1,
+      "hour": 6,
+      "trips": 6742
+    },
+    {
+      "weekday": 1,
+      "hour": 7,
+      "trips": 12195
+    },
+    {
+      "weekday": 1,
+      "hour": 8,
+      "trips": 16423
+    },
+    {
+      "weekday": 1,
+      "hour": 9,
+      "trips": 17685
+    },
+    {
+      "weekday": 1,
+      "hour": 10,
+      "trips": 18603
+    },
+    {
+      "weekday": 1,
+      "hour": 11,
+      "trips": 20069
+    },
+    {
+      "weekday": 1,
+      "hour": 12,
+      "trips": 22236
+    },
+    {
+      "weekday": 1,
+      "hour": 13,
+      "trips": 23109
+    },
+    {
+      "weekday": 1,
+      "hour": 14,
+      "trips": 25776
+    },
+    {
+      "weekday": 1,
+      "hour": 15,
+      "trips": 26386
+    },
+    {
+      "weekday": 1,
+      "hour": 16,
+      "trips": 25737
+    },
+    {
+      "weekday": 1,
+      "hour": 17,
+      "trips": 27330
+    },
+    {
+      "weekday": 1,
+      "hour": 18,
+      "trips": 27724
+    },
+    {
+      "weekday": 1,
+      "hour": 19,
+      "trips": 22919
+    },
+    {
+      "weekday": 1,
+      "hour": 20,
+      "trips": 19944
+    },
+    {
+      "weekday": 1,
+      "hour": 21,
+      "trips": 17700
+    },
+    {
+      "weekday": 1,
+      "hour": 22,
+      "trips": 13288
+    },
+    {
+      "weekday": 1,
+      "hour": 23,
+      "trips": 9597
+    },
+    {
+      "weekday": 2,
+      "hour": 0,
+      "trips": 6077
+    },
+    {
+      "weekday": 2,
+      "hour": 1,
+      "trips": 2468
+    },
+    {
+      "weekday": 2,
+      "hour": 2,
+      "trips": 1219
+    },
+    {
+      "weekday": 2,
+      "hour": 3,
+      "trips": 878
+    },
+    {
+      "weekday": 2,
+      "hour": 4,
+      "trips": 1104
+    },
+    {
+      "weekday": 2,
+      "hour": 5,
+      "trips": 2926
+    },
+    {
+      "weekday": 2,
+      "hour": 6,
+      "trips": 7512
+    },
+    {
+      "weekday": 2,
+      "hour": 7,
+      "trips": 16517
+    },
+    {
+      "weekday": 2,
+      "hour": 8,
+      "trips": 22212
+    },
+    {
+      "weekday": 2,
+      "hour": 9,
+      "trips": 23050
+    },
+    {
+      "weekday": 2,
+      "hour": 10,
+      "trips": 23408
+    },
+    {
+      "weekday": 2,
+      "hour": 11,
+      "trips": 24868
+    },
+    {
+      "weekday": 2,
+      "hour": 12,
+      "trips": 25209
+    },
+    {
+      "weekday": 2,
+      "hour": 13,
+      "trips": 26080
+    },
+    {
+      "weekday": 2,
+      "hour": 14,
+      "trips": 28870
+    },
+    {
+      "weekday": 2,
+      "hour": 15,
+      "trips": 29734
+    },
+    {
+      "weekday": 2,
+      "hour": 16,
+      "trips": 29086
+    },
+    {
+      "weekday": 2,
+      "hour": 17,
+      "trips": 33156
+    },
+    {
+      "weekday": 2,
+      "hour": 18,
+      "trips": 34192
+    },
+    {
+      "weekday": 2,
+      "hour": 19,
+      "trips": 28305
+    },
+    {
+      "weekday": 2,
+      "hour": 20,
+      "trips": 25378
+    },
+    {
+      "weekday": 2,
+      "hour": 21,
+      "trips": 26433
+    },
+    {
+      "weekday": 2,
+      "hour": 22,
+      "trips": 19638
+    },
+    {
+      "weekday": 2,
+      "hour": 23,
+      "trips": 11163
+    },
+    {
+      "weekday": 3,
+      "hour": 0,
+      "trips": 6375
+    },
+    {
+      "weekday": 3,
+      "hour": 1,
+      "trips": 2543
+    },
+    {
+      "weekday": 3,
+      "hour": 2,
+      "trips": 1567
+    },
+    {
+      "weekday": 3,
+      "hour": 3,
+      "trips": 1051
+    },
+    {
+      "weekday": 3,
+      "hour": 4,
+      "trips": 1203
+    },
+    {
+      "weekday": 3,
+      "hour": 5,
+      "trips": 3082
+    },
+    {
+      "weekday": 3,
+      "hour": 6,
+      "trips": 7684
+    },
+    {
+      "weekday": 3,
+      "hour": 7,
+      "trips": 17453
+    },
+    {
+      "weekday": 3,
+      "hour": 8,
+      "trips": 24156
+    },
+    {
+      "weekday": 3,
+      "hour": 9,
+      "trips": 24647
+    },
+    {
+      "weekday": 3,
+      "hour": 10,
+      "trips": 23686
+    },
+    {
+      "weekday": 3,
+      "hour": 11,
+      "trips": 24940
+    },
+    {
+      "weekday": 3,
+      "hour": 12,
+      "trips": 26877
+    },
+    {
+      "weekday": 3,
+      "hour": 13,
+      "trips": 27544
+    },
+    {
+      "weekday": 3,
+      "hour": 14,
+      "trips": 29767
+    },
+    {
+      "weekday": 3,
+      "hour": 15,
+      "trips": 30772
+    },
+    {
+      "weekday": 3,
+      "hour": 16,
+      "trips": 30585
+    },
+    {
+      "weekday": 3,
+      "hour": 17,
+      "trips": 34708
+    },
+    {
+      "weekday": 3,
+      "hour": 18,
+      "trips": 36826
+    },
+    {
+      "weekday": 3,
+      "hour": 19,
+      "trips": 31372
+    },
+    {
+      "weekday": 3,
+      "hour": 20,
+      "trips": 28766
+    },
+    {
+      "weekday": 3,
+      "hour": 21,
+      "trips": 28080
+    },
+    {
+      "weekday": 3,
+      "hour": 22,
+      "trips": 23188
+    },
+    {
+      "weekday": 3,
+      "hour": 23,
+      "trips": 14205
+    },
+    {
+      "weekday": 4,
+      "hour": 0,
+      "trips": 5400
+    },
+    {
+      "weekday": 4,
+      "hour": 1,
+      "trips": 2500
+    },
+    {
+      "weekday": 4,
+      "hour": 2,
+      "trips": 1401
+    },
+    {
+      "weekday": 4,
+      "hour": 3,
+      "trips": 1004
+    },
+    {
+      "weekday": 4,
+      "hour": 4,
+      "trips": 1018
+    },
+    {
+      "weekday": 4,
+      "hour": 5,
+      "trips": 2432
+    },
+    {
+      "weekday": 4,
+      "hour": 6,
+      "trips": 6285
+    },
+    {
+      "weekday": 4,
+      "hour": 7,
+      "trips": 13656
+    },
+    {
+      "weekday": 4,
+      "hour": 8,
+      "trips": 19703
+    },
+    {
+      "weekday": 4,
+      "hour": 9,
+      "trips": 20090
+    },
+    {
+      "weekday": 4,
+      "hour": 10,
+      "trips": 19725
+    },
+    {
+      "weekday": 4,
+      "hour": 11,
+      "trips": 20170
+    },
+    {
+      "weekday": 4,
+      "hour": 12,
+      "trips": 21480
+    },
+    {
+      "weekday": 4,
+      "hour": 13,
+      "trips": 22007
+    },
+    {
+      "weekday": 4,
+      "hour": 14,
+      "trips": 24258
+    },
+    {
+      "weekday": 4,
+      "hour": 15,
+      "trips": 26182
+    },
+    {
+      "weekday": 4,
+      "hour": 16,
+      "trips": 26391
+    },
+    {
+      "weekday": 4,
+      "hour": 17,
+      "trips": 30662
+    },
+    {
+      "weekday": 4,
+      "hour": 18,
+      "trips": 33004
+    },
+    {
+      "weekday": 4,
+      "hour": 19,
+      "trips": 28242
+    },
+    {
+      "weekday": 4,
+      "hour": 20,
+      "trips": 25432
+    },
+    {
+      "weekday": 4,
+      "hour": 21,
+      "trips": 26370
+    },
+    {
+      "weekday": 4,
+      "hour": 22,
+      "trips": 23343
+    },
+    {
+      "weekday": 4,
+      "hour": 23,
+      "trips": 15738
+    },
+    {
+      "weekday": 5,
+      "hour": 0,
+      "trips": 8438
+    },
+    {
+      "weekday": 5,
+      "hour": 1,
+      "trips": 4603
+    },
+    {
+      "weekday": 5,
+      "hour": 2,
+      "trips": 2517
+    },
+    {
+      "weekday": 5,
+      "hour": 3,
+      "trips": 1650
+    },
+    {
+      "weekday": 5,
+      "hour": 4,
+      "trips": 1365
+    },
+    {
+      "weekday": 5,
+      "hour": 5,
+      "trips": 2460
+    },
+    {
+      "weekday": 5,
+      "hour": 6,
+      "trips": 5987
+    },
+    {
+      "weekday": 5,
+      "hour": 7,
+      "trips": 12573
+    },
+    {
+      "weekday": 5,
+      "hour": 8,
+      "trips": 16871
+    },
+    {
+      "weekday": 5,
+      "hour": 9,
+      "trips": 17802
+    },
+    {
+      "weekday": 5,
+      "hour": 10,
+      "trips": 19107
+    },
+    {
+      "weekday": 5,
+      "hour": 11,
+      "trips": 19325
+    },
+    {
+      "weekday": 5,
+      "hour": 12,
+      "trips": 20431
+    },
+    {
+      "weekday": 5,
+      "hour": 13,
+      "trips": 21605
+    },
+    {
+      "weekday": 5,
+      "hour": 14,
+      "trips": 24071
+    },
+    {
+      "weekday": 5,
+      "hour": 15,
+      "trips": 24856
+    },
+    {
+      "weekday": 5,
+      "hour": 16,
+      "trips": 24975
+    },
+    {
+      "weekday": 5,
+      "hour": 17,
+      "trips": 27259
+    },
+    {
+      "weekday": 5,
+      "hour": 18,
+      "trips": 28196
+    },
+    {
+      "weekday": 5,
+      "hour": 19,
+      "trips": 25953
+    },
+    {
+      "weekday": 5,
+      "hour": 20,
+      "trips": 20641
+    },
+    {
+      "weekday": 5,
+      "hour": 21,
+      "trips": 21396
+    },
+    {
+      "weekday": 5,
+      "hour": 22,
+      "trips": 23409
+    },
+    {
+      "weekday": 5,
+      "hour": 23,
+      "trips": 21143
+    },
+    {
+      "weekday": 6,
+      "hour": 0,
+      "trips": 17847
+    },
+    {
+      "weekday": 6,
+      "hour": 1,
+      "trips": 13770
+    },
+    {
+      "weekday": 6,
+      "hour": 2,
+      "trips": 9897
+    },
+    {
+      "weekday": 6,
+      "hour": 3,
+      "trips": 5818
+    },
+    {
+      "weekday": 6,
+      "hour": 4,
+      "trips": 3022
+    },
+    {
+      "weekday": 6,
+      "hour": 5,
+      "trips": 1532
+    },
+    {
+      "weekday": 6,
+      "hour": 6,
+      "trips": 2770
+    },
+    {
+      "weekday": 6,
+      "hour": 7,
+      "trips": 4512
+    },
+    {
+      "weekday": 6,
+      "hour": 8,
+      "trips": 7855
+    },
+    {
+      "weekday": 6,
+      "hour": 9,
+      "trips": 12257
+    },
+    {
+      "weekday": 6,
+      "hour": 10,
+      "trips": 16015
+    },
+    {
+      "weekday": 6,
+      "hour": 11,
+      "trips": 19103
+    },
+    {
+      "weekday": 6,
+      "hour": 12,
+      "trips": 23058
+    },
+    {
+      "weekday": 6,
+      "hour": 13,
+      "trips": 23288
+    },
+    {
+      "weekday": 6,
+      "hour": 14,
+      "trips": 23574
+    },
+    {
+      "weekday": 6,
+      "hour": 15,
+      "trips": 25128
+    },
+    {
+      "weekday": 6,
+      "hour": 16,
+      "trips": 26972
+    },
+    {
+      "weekday": 6,
+      "hour": 17,
+      "trips": 26562
+    },
+    {
+      "weekday": 6,
+      "hour": 18,
+      "trips": 27057
+    },
+    {
+      "weekday": 6,
+      "hour": 19,
+      "trips": 26107
+    },
+    {
+      "weekday": 6,
+      "hour": 20,
+      "trips": 20895
+    },
+    {
+      "weekday": 6,
+      "hour": 21,
+      "trips": 22280
+    },
+    {
+      "weekday": 6,
+      "hour": 22,
+      "trips": 24158
+    },
+    {
+      "weekday": 6,
+      "hour": 23,
+      "trips": 24106
+    },
+    {
+      "weekday": 7,
+      "hour": 0,
+      "trips": 19862
+    },
+    {
+      "weekday": 7,
+      "hour": 1,
+      "trips": 15666
+    },
+    {
+      "weekday": 7,
+      "hour": 2,
+      "trips": 11532
+    },
+    {
+      "weekday": 7,
+      "hour": 3,
+      "trips": 7223
+    },
+    {
+      "weekday": 7,
+      "hour": 4,
+      "trips": 3689
+    },
+    {
+      "weekday": 7,
+      "hour": 5,
+      "trips": 1555
+    },
+    {
+      "weekday": 7,
+      "hour": 6,
+      "trips": 2478
+    },
+    {
+      "weekday": 7,
+      "hour": 7,
+      "trips": 4022
+    },
+    {
+      "weekday": 7,
+      "hour": 8,
+      "trips": 6374
+    },
+    {
+      "weekday": 7,
+      "hour": 9,
+      "trips": 10141
+    },
+    {
+      "weekday": 7,
+      "hour": 10,
+      "trips": 14896
+    },
+    {
+      "weekday": 7,
+      "hour": 11,
+      "trips": 18302
+    },
+    {
+      "weekday": 7,
+      "hour": 12,
+      "trips": 20686
+    },
+    {
+      "weekday": 7,
+      "hour": 13,
+      "trips": 21769
+    },
+    {
+      "weekday": 7,
+      "hour": 14,
+      "trips": 21762
+    },
+    {
+      "weekday": 7,
+      "hour": 15,
+      "trips": 20982
+    },
+    {
+      "weekday": 7,
+      "hour": 16,
+      "trips": 21262
+    },
+    {
+      "weekday": 7,
+      "hour": 17,
+      "trips": 20743
+    },
+    {
+      "weekday": 7,
+      "hour": 18,
+      "trips": 19503
+    },
+    {
+      "weekday": 7,
+      "hour": 19,
+      "trips": 16049
+    },
+    {
+      "weekday": 7,
+      "hour": 20,
+      "trips": 14589
+    },
+    {
+      "weekday": 7,
+      "hour": 21,
+      "trips": 13787
+    },
+    {
+      "weekday": 7,
+      "hour": 22,
+      "trips": 11403
+    },
+    {
+      "weekday": 7,
+      "hour": 23,
+      "trips": 8808
+    }
+  ],
+  "query_ms": 98.25,
+  "filters": {
+    "start": "2024-01-01",
+    "end": "2024-01-31",
+    "borough": null,
+    "payment": null
+  }
+}

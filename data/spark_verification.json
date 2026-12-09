@@ -1,0 +1,22 @@
+{
+  "engine": "apache-spark",
+  "spark_version": "3.5.3",
+  "master": "local[2]",
+  "application_id": "local-1795800227674",
+  "quality": {
+    "outside_period": 18,
+    "invalid_duration": 886,
+    "invalid_total": 32230,
+    "accepted": 2871850,
+    "invalid_distance": 59640
+  },
+  "summary": {
+    "trips": 2871850,
+    "gross_usd": 78477579.47000337,
+    "avg_distance_mi": 3.2937371589739945,
+    "avg_duration_min": 15.742712902832626
+  },
+  "elapsed_seconds": 32.503,
+  "write_verified": false,
+  "built_at": "2026-11-27T17:24:19.278029+00:00"
+}

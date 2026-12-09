@@ -1,0 +1,63 @@
+26/11/27 17:23:46 WARN Shell: Did not find winutils.exe: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+26/11/27 17:23:46 INFO SparkContext: Running Spark version 3.5.3
+26/11/27 17:23:46 INFO SparkContext: OS info Windows 11, 10.0, amd64
+26/11/27 17:23:46 INFO SparkContext: Java version 17.0.21.1
+26/11/27 17:23:46 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/27 17:23:46 INFO ResourceUtils: ==============================================================
+26/11/27 17:23:46 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/27 17:23:46 INFO ResourceUtils: ==============================================================
+26/11/27 17:23:46 INFO SparkContext: Submitted application: NYC-Taxi-2024-01
+26/11/27 17:23:46 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/27 17:23:47 INFO ResourceProfile: Limiting resource is cpu
+26/11/27 17:23:47 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/27 17:23:47 INFO SecurityManager: Changing view acls to: LENOVO
+26/11/27 17:23:47 INFO SecurityManager: Changing modify acls to: LENOVO
+26/11/27 17:23:47 INFO SecurityManager: Changing view acls groups to: 
+26/11/27 17:23:47 INFO SecurityManager: Changing modify acls groups to: 
+26/11/27 17:23:47 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: LENOVO; groups with view permissions: EMPTY; users with modify permissions: LENOVO; groups with modify permissions: EMPTY
+26/11/27 17:23:47 INFO Utils: Successfully started service 'sparkDriver' on port 57339.
+26/11/27 17:23:47 INFO SparkEnv: Registering MapOutputTracker
+26/11/27 17:23:47 INFO SparkEnv: Registering BlockManagerMaster
+26/11/27 17:23:47 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/27 17:23:47 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/27 17:23:47 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/27 17:23:47 INFO DiskBlockManager: Created local directory at C:\Users\LENOVO\Documents\ChatGPT\bigdata\.runtime\tmp\blockmgr-436d23d6-23bf-45cc-a9aa-9b47d325bb1e
+26/11/27 17:23:47 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/11/27 17:23:47 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/27 17:23:47 INFO JettyUtils: Start Jetty 127.0.0.1:4040 for SparkUI
+26/11/27 17:23:47 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/27 17:23:47 INFO Executor: Starting executor ID driver on host 127.0.0.1
+26/11/27 17:23:47 INFO Executor: OS info Windows 11, 10.0, amd64
+26/11/27 17:23:47 INFO Executor: Java version 17.0.21.1
+26/11/27 17:23:47 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/11/27 17:23:47 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@21ef4d62 for default.
+26/11/27 17:23:47 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 57341.
+26/11/27 17:23:47 INFO NettyBlockTransferService: Server created on 127.0.0.1:57341
+26/11/27 17:23:47 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/27 17:23:47 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 127.0.0.1, 57341, None)
+26/11/27 17:23:47 INFO BlockManagerMasterEndpoint: Registering block manager 127.0.0.1:57341 with 1048.8 MiB RAM, BlockManagerId(driver, 127.0.0.1, 57341, None)
+26/11/27 17:23:47 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 127.0.0.1, 57341, None)
+26/11/27 17:23:47 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 127.0.0.1, 57341, None)
+{
+  "engine": "apache-spark",
+  "spark_version": "3.5.3",
+  "master": "local[2]",
+  "application_id": "local-1795800227674",
+  "quality": {
+    "outside_period": 18,
+    "invalid_duration": 886,
+    "invalid_total": 32230,
+    "accepted": 2871850,
+    "invalid_distance": 59640
+  },
+  "summary": {
+    "trips": 2871850,
+    "gross_usd": 78477579.47000337,
+    "avg_distance_mi": 3.2937371589739945,
+    "avg_duration_min": 15.742712902832626
+  },
+  "elapsed_seconds": 32.503,
+  "write_verified": false,
+  "built_at": "2026-11-27T17:24:19.278029+00:00"
+}
+PASS: Spark and DuckDB match for all quality counts, clean count, gross USD, average distance and duration.
