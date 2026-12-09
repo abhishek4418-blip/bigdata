@@ -1,0 +1,30 @@
+.venv/
+.runtime/
+__pycache__/
+.pytest_cache/
+artifacts/
+*.pyc
+*.log
+*.partial
+*.tmp
+.env
+.env.*
+!.env.example
+
+# Keep large datasets, generated marts, probe outputs and archives local.
+data/**
+# Publish provenance and small, reproducible validation evidence.
+!data/raw/
+!data/raw/manifest.json
+!data/raw/manifest-multi.json
+!data/raw/taxi_zone_lookup.csv
+!data/build_report.json
+!data/build_report_multi.json
+!data/cluster_audit.json
+!data/cluster_audit_multi.json
+!data/spark_verification.json
+!data/dashboard_snapshot.json
+!data/taxi-daily-demo.csv
+!data/cluster-run-20261128-021441.log
+!data/cluster-run-multi-20261128-022826.log
+!data/spark-run.log
